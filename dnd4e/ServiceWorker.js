@@ -1,9 +1,9 @@
 const cacheName = "S6Team-Dnd4e-1.0";
 const contentToCache = [
-    "Build/5a65b6471ce23e357c70e6eaf3264f61.loader.js",
+    "Build/00337c85de0100c7ceabe1e2a378474e.loader.js",
     "Build/66061c6da569ddeec3c93dff6cd9ea63.framework.js.unityweb",
-    "Build/11250eb733768f625112cf047eb1d3dc.data.unityweb",
-    "Build/bb74fce09644b181e2b5c943cf0e91e0.wasm.unityweb",
+    "Build/0562e14e3bfab3f4f00c2f3ab4acca63.data.unityweb",
+    "Build/33528a6c5b854f674731bae369615d43.wasm.unityweb",
     "TemplateData/style.css"
 
 ];

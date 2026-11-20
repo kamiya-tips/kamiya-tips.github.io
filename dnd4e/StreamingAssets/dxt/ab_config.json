@@ -53,7 +53,7 @@
                 "FontAsset/AlimamaFangYuanTiVF-Thin SDF_Outline.mat"
             ],
             "dependencies": [],
-            "hash": "7ab4584599467633c37e488f26f19c37"
+            "hash": "2be0c60e58748cfb2fff232bdaf927b5"
         },
         {
             "name": "prefab/scene/spritetemplate.prefab",
@@ -264,7 +264,7 @@
                 "atlas/common/uihead.spriteatlasv2",
                 "fontasset"
             ],
-            "hash": "f8a09b1414ec2fdcc1c4d4cd0699a728"
+            "hash": "2e136f77daee5406d68960350361391d"
         },
         {
             "name": "prefab/ui/panel/settingpanel.prefab",
@@ -313,11 +313,11 @@
     "I18Infos": [
         {
             "language": 40,
-            "hash": "507a3056c897c95a3e0c8b3cf5dce97a"
+            "hash": "c37b5ded2f90fbc0239fa68c7b6dbd17"
         },
         {
             "language": 10,
-            "hash": "c064492cbaeb60eeef5aa2e843cb74dd"
+            "hash": "a7765be2175d26bdb5f931367fa295fc"
         }
     ],
     "AudioInfos": [

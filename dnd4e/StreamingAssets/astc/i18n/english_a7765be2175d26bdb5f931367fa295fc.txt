@@ -58,6 +58,17 @@ TEXT_0053	Class
 TEXT_0054	Race
 TEXT_0055	Size
 TEXT_0056	Basic
+TEXT_0057	Initiative
+TEXT_0058	Surge/Day
+TEXT_0059	Skill
+TEXT_0060	Passive insight
+TEXT_0061	Passive perception
+TEXT_0062	Equipment
+TEXT_0063	Right hand
+TEXT_0064	Left hand
+TEXT_0065	Armor
+TEXT_0066	Info
+TEXT_0067	Talent
 ABILITY_0	Strength
 ABILITY_1	Constitution
 ABILITY_2	Dexterity
@@ -191,6 +202,7 @@ EFFECT_00034	First Strike
 EFFECT_00035	At first turn,gain <color=#4ECDC4>combat advantage</color> <br>against creatures that haven't acted yet 
 EFFECT_00036	Second Chance
 EFFECT_00037	reroll once <color=#4ECDC4>critical hit</color>
+EFFECT_00038	Grids a role can <color=#4ECDC4>move</color>
 MOVE_TYPE_01	Move
 MOVE_TYPE_02	Run
 MOVE_TYPE_03	Shift
@@ -199,6 +211,7 @@ TOOLTIP_00001	◆ <color=#FFD700><b>{0}</b></color>
 TOOLTIP_00002	<color=#6BFF6B>+{0}</color> {1}
 TOOLTIP_00003	<color=#FF6B6B>{0}</color> {1}
 TOOLTIP_00004	<margin-left=20><size=80%><color=#AAAAAA>{0}</color></size>
+TOOLTIP_00005	<color=#6BFF6B>{0}</color> {1}
 ROLE_NAME_0001	Tom
 ROLE_NAME_0002	Dane
 ROLE_NAME_0003	Balu
