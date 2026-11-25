@@ -53,7 +53,7 @@
                 "FontAsset/AlimamaFangYuanTiVF-Thin SDF_Outline.mat"
             ],
             "dependencies": [],
-            "hash": "2be0c60e58748cfb2fff232bdaf927b5"
+            "hash": "7d1af90dc3450f86106e891bd219f0c8"
         },
         {
             "name": "prefab/scene/spritetemplate.prefab",
@@ -193,6 +193,17 @@
             "hash": "1e5b0b930ef91dd42ec0a62bc9f666dd"
         },
         {
+            "name": "prefab/ui/item/roleinfopowerbuttonitem.prefab",
+            "assets": [
+                "Prefab/UI/Item/RoleInfoPowerButtonItem.prefab"
+            ],
+            "dependencies": [
+                "atlas/common/uicommon.spriteatlasv2",
+                "fontasset"
+            ],
+            "hash": "1c17650fdfd36178aca32ffd400a3b1d"
+        },
+        {
             "name": "prefab/ui/panel/combatinfopanel.prefab",
             "assets": [
                 "Prefab/UI/Panel/CombatInfoPanel.prefab"
@@ -262,9 +273,10 @@
             "dependencies": [
                 "atlas/common/uicommon.spriteatlasv2",
                 "atlas/common/uihead.spriteatlasv2",
-                "fontasset"
+                "fontasset",
+                "prefab/ui/item/roleinfopowerbuttonitem.prefab"
             ],
-            "hash": "2e136f77daee5406d68960350361391d"
+            "hash": "8cf588387ac6caca3d6cc0f490a8bc7e"
         },
         {
             "name": "prefab/ui/panel/settingpanel.prefab",
@@ -313,7 +325,7 @@
     "I18Infos": [
         {
             "language": 40,
-            "hash": "c37b5ded2f90fbc0239fa68c7b6dbd17"
+            "hash": "59bd364d2ea41c859265bb50b10e5bee"
         },
         {
             "language": 10,
