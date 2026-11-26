@@ -78,6 +78,7 @@ TEXT_0073	受训
 TEXT_0074	检定
 TEXT_0075	目标
 TEXT_0076	效果
+TEXT_0077	+ {0}
 POWER_TYPE_0	任意威能
 POWER_TYPE_1	遭遇威能
 POWER_TYPE_2	每日威能
@@ -257,6 +258,16 @@ SOURCE_TYPE_04	智力调整值
 SOURCE_TYPE_05	感知调整值
 SOURCE_TYPE_06	魅力调整值
 SOURCE_TYPE_07	专长
+TARGET_NAME_01	敌单体
+TARGET_NAME_02	友单体
+TARGET_NAME_03	全体
+TARGET_NAME_04	敌全体
+TARGET_NAME_05	空地
+RANGE_NAME_01	近战
+RANGE_NAME_02	冲击<br>范围 {0}
+RANGE_NAME_03	远程<br>距离 {0}
+RANGE_NAME_04	瞬发<br>距离 {0}
+RANGE_NAME_05	远程<br>距离 {0}<br>范围 {1}
 TOOLTIP_00001	◆ <color=#FFD700><b>{0}</b></color>
 TOOLTIP_00002	<color=#6BFF6B>+{0}</color> {1}
 TOOLTIP_00003	<color=#FF6B6B>{0}</color> {1}
