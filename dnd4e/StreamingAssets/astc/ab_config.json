@@ -53,7 +53,7 @@
                 "FontAsset/AlimamaFangYuanTiVF-Thin SDF_Outline.mat"
             ],
             "dependencies": [],
-            "hash": "df9a10bda37cdd6ce41eb68311229d12"
+            "hash": "45de9233513d8a7d69835f4634e843f6"
         },
         {
             "name": "prefab/scene/spritetemplate.prefab",
@@ -276,7 +276,7 @@
                 "fontasset",
                 "prefab/ui/item/roleinfopowerbuttonitem.prefab"
             ],
-            "hash": "287c1e8fdec1ace132ae8f7ec875a5ae"
+            "hash": "0f6d56dcfb67d1aff84497e4435c76f4"
         },
         {
             "name": "prefab/ui/panel/settingpanel.prefab",
@@ -325,7 +325,7 @@
     "I18Infos": [
         {
             "language": 40,
-            "hash": "e5c3e8bb6595870b86f8b6e8db773412"
+            "hash": "eca7973a698a3e048ce14adaa64d1187"
         },
         {
             "language": 10,

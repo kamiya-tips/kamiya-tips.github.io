@@ -85,16 +85,16 @@ POWER_TYPE_2	每日威能
 ABILITY_0	力量
 ABILITY_1	体质
 ABILITY_2	敏捷
-ABILITY_3	智慧
+ABILITY_3	智力
 ABILITY_4	感知
 ABILITY_5	魅力
 ABILITY_DESC_0	力量描述
 ABILITY_DESC_1	体质描述
 ABILITY_DESC_2	敏捷描述
-ABILITY_DESC_3	智慧描述
+ABILITY_DESC_3	智力描述
 ABILITY_DESC_4	感知描述
 ABILITY_DESC_5	魅力描述
-DEFENSE_0	AC
+DEFENSE_0	护甲
 DEFENSE_1	强韧
 DEFENSE_2	反射
 DEFENSE_3	意志
@@ -191,6 +191,45 @@ POWER_00030	灵动打击
 POWER_00031	猎熊陷阱
 POWER_00032	双牙打击
 POWER_00033	双重射击
+POWER_DESC_TITLE_01	命中
+POWER_DESC_TITLE_02	失手
+POWER_DESC_TITLE_03	效果
+POWER_DESC_TITLE_04	特殊
+POWER_DESC_TITLE_05	维持
+POWER_DESC_00001	造成<color=#4ECDC4>1倍武器</color>+<color=#4ECDC4>力量调整值</color>伤害，对相邻另一名敌人造成<color=#4ECDC4>力量调整值</color>伤害
+POWER_DESC_00002	造成<color=#4ECDC4>1倍武器</color>伤害
+POWER_DESC_00003	造成<color=#4ECDC4>1倍武器</color>+<color=#4ECDC4>力量调整值</color>伤害，<color=#4ECDC4>击倒</color>对方
+POWER_DESC_00004	造成<color=#4ECDC4>2倍武器</color>+<color=#4ECDC4>力量调整值</color>伤害，对目标获得<color=#4ECDC4>威能</color>加成<color=#4ECDC4>攻击</color>+2 <color=#4ECDC4>伤害</color>+4，持续到遭遇结束
+POWER_DESC_00005	对目标获得<color=#4ECDC4>威能</color>加成<color=#4ECDC4>攻击</color>+1 <color=#4ECDC4>伤害</color>+2，持续到遭遇结束
+POWER_DESC_00006	造成<color=#4ECDC4>1d6</color>+<color=#4ECDC4>体质调整值</color>伤害
+POWER_DESC_00007	造成<color=#4ECDC4>2d4</color>+<color=#4ECDC4>智力调整值</color>伤害
+POWER_DESC_00008	造成<color=#4ECDC4>1d6</color>+<color=#4ECDC4>智力调整值</color>伤害，目标<color=#4ECDC4>迟缓</color>直到攻击者下回合结束
+POWER_DESC_00009	造成<color=#4ECDC4>1d6</color>+<color=#4ECDC4>智力调整值</color>伤害
+POWER_DESC_00010	造成<color=#4ECDC4>2d8</color>+<color=#4ECDC4>智力调整值</color>伤害，目标<color=#4ECDC4>眩晕</color>直到攻击者下回合结束
+POWER_DESC_00011	造成<color=#4ECDC4>2d6</color>+<color=#4ECDC4>智力调整值</color>伤害
+POWER_DESC_00012	在敌人身边咒唤一个火球进行攻击，任何在火球附近开始自己回合的角色受到<color=#4ECDC4>2d6</color>+<color=#4ECDC4>智力调整值</color>伤害
+POWER_DESC_00013	使用<color=#4ECDC4>次要动作</color>进行维持，<color=#4ECDC4>移动动作</color>移动火球速度6，<color=#4ECDC4>标准动作</color>进行攻击
+POWER_DESC_00014	造成<color=#4ECDC4>1d8</color>+<color=#4ECDC4>感知调整值</color>伤害，指定一个友方，下次攻击这个目标时获得<color=#4ECDC4>威能</color>加成<color=#4ECDC4>攻击</color>+2
+POWER_DESC_00015	造成<color=#4ECDC4>1d6</color>+<color=#4ECDC4>感知调整值</color>伤害，指定一个友方，进行一次豁免检定，无需豁免检点时，获得等同<color=#4ECDC4>魅力调整值</color>的<color=#4ECDC4>护盾</color>
+POWER_DESC_00016	造成<color=#4ECDC4>1d8</color>+<color=#4ECDC4>感知调整值</color>伤害
+POWER_DESC_00017	冲击范围内的友方获得<color=#4ECDC4>威能</color>加成<color=#4ECDC4>攻击</color>+2，直到攻击者下回合结束
+POWER_DESC_00018	造成<color=#4ECDC4>3d8</color>+<color=#4ECDC4>感知调整值</color>伤害，目标对你的攻击<color=#4ECDC4>易伤</color>+5(豁免检定结束)
+POWER_DESC_00019	伤害减半
+POWER_DESC_00020	目标进行一次<color=#4ECDC4>回气</color>+1d6
+POWER_DESC_00021	每次遭遇2次，每回合1次
+POWER_DESC_00022	造成<color=#4ECDC4>1倍武器</color>+<color=#4ECDC4>敏捷调整值</color>伤害
+POWER_DESC_00023	造成<color=#4ECDC4>1倍武器</color>+<color=#4ECDC4>敏捷调整值</color>+<color=#4ECDC4>魅力调整值</color>伤害
+POWER_DESC_00024	造成<color=#4ECDC4>1倍武器</color>+<color=#4ECDC4>敏捷调整值</color>伤害，目标<color=#4ECDC4>眩晕</color>直到攻击者下回合结束
+POWER_DESC_00025	造成<color=#4ECDC4>2倍武器</color>+<color=#4ECDC4>敏捷调整值</color>伤害，目标<color=#4ECDC4>失明</color>直到攻击者下回合结束
+POWER_DESC_00026	伤害减半
+POWER_DESC_00027	攻击前快步1格
+POWER_DESC_00028	造成<color=#4ECDC4>1倍武器</color>+<color=#4ECDC4>敏捷调整值</color>伤害
+POWER_DESC_00029	对一个目标进行2次攻击或对2个目标分别进行1次攻击
+POWER_DESC_00030	每次攻击造成<color=#4ECDC4>1倍武器</color>伤害
+POWER_DESC_00031	对一个目标进行2次攻击
+POWER_DESC_00032	每次攻击造成<color=#4ECDC4>1倍武器</color>+<color=#4ECDC4>敏捷调整值</color>伤害
+POWER_DESC_00033	造成<color=#4ECDC4>2倍武器</color>+<color=#4ECDC4>敏捷调整值</color>伤害,目标<color=#4ECDC4>迟缓</color>和<color=#4ECDC4>持续伤害</color>5(豁免检定结束)
+POWER_DESC_00034	伤害减半，目标<color=#4ECDC4>迟缓</color>直到攻击者下回合结束
 ITEM_00001	长剑
 ITEM_00002	长棍
 ITEM_00003	鳞甲
@@ -231,7 +270,7 @@ EFFECT_00023	<color=#4ECDC4>{0}</color>，速度降为2
 EFFECT_00024	眩晕
 EFFECT_00025	<color=#4ECDC4>{0}</color>，只能进行一个动作
 EFFECT_00026	法杖防御
-EFFECT_00027	被命中时，如果攻击小于<br><color=#4ECDC4>AC + 体质调整值</color>，抵消一次伤害
+EFFECT_00027	被命中时，如果攻击小于<br><color=#4ECDC4>护甲 + 体质调整值</color>，抵消一次伤害
 EFFECT_00028	需要消耗<color=#4ECDC4>{0}</color>进行维持
 EFFECT_00029	对<color=#4ECDC4>{0}</color>的下次一攻击
 EFFECT_00030	被<color=#4ECDC4>{0}</color>攻击时<br><color=#4ECDC4>豁免检定</color>结束
@@ -264,10 +303,10 @@ TARGET_NAME_03	全体
 TARGET_NAME_04	敌全体
 TARGET_NAME_05	空地
 RANGE_NAME_01	近战
-RANGE_NAME_02	冲击<br>范围 {0}
-RANGE_NAME_03	远程<br>距离 {0}
-RANGE_NAME_04	瞬发<br>距离 {0}
-RANGE_NAME_05	远程<br>距离 {0}<br>范围 {1}
+RANGE_NAME_02	冲击 范围 {0}
+RANGE_NAME_03	远程 距离 {0}
+RANGE_NAME_04	瞬发 距离 {0}
+RANGE_NAME_05	远程 距离 {0} 范围 {1}
 TOOLTIP_00001	◆ <color=#FFD700><b>{0}</b></color>
 TOOLTIP_00002	<color=#6BFF6B>+{0}</color> {1}
 TOOLTIP_00003	<color=#FF6B6B>{0}</color> {1}
