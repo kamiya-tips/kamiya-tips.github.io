@@ -14,7 +14,7 @@
                 "Atlas/Common/UiCommon.spriteatlasv2"
             ],
             "dependencies": [],
-            "hash": "2d8de61e1924458be2e634474739031c"
+            "hash": "39f1e57cadc32810c43686225155ec2c"
         },
         {
             "name": "atlas/common/uihead.spriteatlasv2",
@@ -53,7 +53,7 @@
                 "FontAsset/AlimamaFangYuanTiVF-Thin SDF_Outline.mat"
             ],
             "dependencies": [],
-            "hash": "45de9233513d8a7d69835f4634e843f6"
+            "hash": "16e795610d49bf2f9b822f5118db5cbc"
         },
         {
             "name": "prefab/scene/spritetemplate.prefab",
@@ -204,6 +204,28 @@
             "hash": "1c17650fdfd36178aca32ffd400a3b1d"
         },
         {
+            "name": "prefab/ui/item/talentbuttonitem.prefab",
+            "assets": [
+                "Prefab/UI/Item/TalentButtonItem.prefab"
+            ],
+            "dependencies": [
+                "atlas/common/uicommon.spriteatlasv2",
+                "fontasset"
+            ],
+            "hash": "7071c079ef90fbcef1e472268d4c316a"
+        },
+        {
+            "name": "prefab/ui/item/wikibuttonitem.prefab",
+            "assets": [
+                "Prefab/UI/Item/WIkiButtonItem.prefab"
+            ],
+            "dependencies": [
+                "atlas/common/uicommon.spriteatlasv2",
+                "fontasset"
+            ],
+            "hash": "29dbd3a7c162c5ebbf2eeecb0618b4b4"
+        },
+        {
             "name": "prefab/ui/panel/combatinfopanel.prefab",
             "assets": [
                 "Prefab/UI/Panel/CombatInfoPanel.prefab"
@@ -252,7 +274,7 @@
                 "prefab/ui/item/movebuttonitem.prefab",
                 "prefab/ui/item/powerbuttonitem.prefab"
             ],
-            "hash": "82cfc468068d28c0faf51a249b3315ec"
+            "hash": "2462ffda06d557112487a25ce1817d65"
         },
         {
             "name": "prefab/ui/panel/notepanel.prefab",
@@ -274,9 +296,10 @@
                 "atlas/common/uicommon.spriteatlasv2",
                 "atlas/common/uihead.spriteatlasv2",
                 "fontasset",
-                "prefab/ui/item/roleinfopowerbuttonitem.prefab"
+                "prefab/ui/item/roleinfopowerbuttonitem.prefab",
+                "prefab/ui/item/talentbuttonitem.prefab"
             ],
-            "hash": "0f6d56dcfb67d1aff84497e4435c76f4"
+            "hash": "8711011befd80279a94eeb4a457bc5e8"
         },
         {
             "name": "prefab/ui/panel/settingpanel.prefab",
@@ -320,12 +343,24 @@
                 "fontasset"
             ],
             "hash": "7107693b4e1d54f4b61412d51b74393d"
+        },
+        {
+            "name": "prefab/ui/panel/wikipanel.prefab",
+            "assets": [
+                "Prefab/UI/Panel/WikiPanel.prefab"
+            ],
+            "dependencies": [
+                "atlas/common/uicommon.spriteatlasv2",
+                "fontasset",
+                "prefab/ui/item/wikibuttonitem.prefab"
+            ],
+            "hash": "2eb7764f946a2bd72a33f53e06d9c9b3"
         }
     ],
     "I18Infos": [
         {
             "language": 40,
-            "hash": "eca7973a698a3e048ce14adaa64d1187"
+            "hash": "67f739c5e4b4867a39d5c77257870b41"
         },
         {
             "language": 10,
