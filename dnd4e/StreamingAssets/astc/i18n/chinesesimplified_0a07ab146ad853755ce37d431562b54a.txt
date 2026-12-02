@@ -347,19 +347,19 @@ TOOLTIP_00004	<margin-left=20><size=80%><color=#AAAAAA>{0}</color></size>
 TOOLTIP_00005	<color=#6BFF6B>{0}</color> {1}
 TOOLTIP_00006	<color=#4ECDC4>{0}</color>武器
 TOOLTIP_00007	<color=#4ECDC4>{0}</color>
-WIKI_00001	帮助1
-WIKI_00002	帮助2
-WIKI_00003	帮助3
-WIKI_00004	帮助4
-WIKI_00005	帮助5
-WIKI_00006	帮助6
-WIKI_00007	帮助7
-WIKI_00008	帮助8
-WIKI_00009	帮助9
-WIKI_00010	帮助10
-WIKI_DESC_00001	帮助介绍1
-WIKI_DESC_00002	帮助介绍2
-WIKI_DESC_00003	帮助介绍3
+WIKI_00001	先攻	xian1gong1
+WIKI_00002	单位动作	dan1wei4dong4zuo4
+WIKI_00003	遭遇	zao1yu4
+WIKI_00004	帮助4	bang1zhu44
+WIKI_00005	帮助5	bang1zhu45
+WIKI_00006	帮助6	bang1zhu46
+WIKI_00007	帮助7	bang1zhu47
+WIKI_00008	帮助8	bang1zhu48
+WIKI_00009	帮助9	bang1zhu49
+WIKI_00010	帮助10	bang1zhu410
+WIKI_DESC_00001	每个角色的行动顺序，每场遭遇开始时，进行<color=#4ECDC4>先攻检定</color>(<color=#4ECDC4>D20+敏捷调整值</color>)，根据结果决定先后行动顺序
+WIKI_DESC_00002	每个单位回合开始时，会有<color=#D32F2F>标准动作</color>，<color=#1976D2>移动动作</color>，<color=#388E3C>次要动作</color>3个动作，不同的行为会消耗相应的动作，不消耗动作的行为被称为<color=#7B1FA2>自由动作</color>。<br>动作根据优先度可以进行替换<color=#D32F2F>标准动作</color>=><color=#1976D2>移动动作</color>=><color=#388E3C>次要动作</color>
+WIKI_DESC_00003	当遇到敌人时，会进入<color=#4ECDC4>遭遇</color>。<br>根据<color=#4ECDC4>先攻</color>决定好行动顺序后，每个角色开始自己的动作被成为<color=#4ECDC4>回合</color>。<br>每个角色都进行过自己的<color=#4ECDC4>回合</color>后进入下一个循环被称为<color=#4ECDC4>轮</color>。<br>整个战斗持续进行，直到<color=#4ECDC4>遭遇</color>结束。
 WIKI_DESC_00004	帮助介绍4
 WIKI_DESC_00005	帮助介绍5
 WIKI_DESC_00006	帮助介绍6
