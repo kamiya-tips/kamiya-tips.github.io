@@ -53,7 +53,7 @@
                 "FontAsset/AlimamaFangYuanTiVF-Thin SDF_Outline.mat"
             ],
             "dependencies": [],
-            "hash": "9d8c65a7d67f23f936970474a4436407"
+            "hash": "1dafafb625bdd4df949e14d5fa4f81a3"
         },
         {
             "name": "prefab/scene/spritetemplate.prefab",
@@ -360,7 +360,7 @@
     "I18Infos": [
         {
             "language": 40,
-            "hash": "0a07ab146ad853755ce37d431562b54a"
+            "hash": "160c29e97030f2da0e7b167163715304"
         },
         {
             "language": 10,

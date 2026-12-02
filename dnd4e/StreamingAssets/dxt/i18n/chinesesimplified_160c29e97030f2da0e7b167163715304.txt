@@ -350,23 +350,31 @@ TOOLTIP_00007	<color=#4ECDC4>{0}</color>
 WIKI_00001	先攻	xian1gong1
 WIKI_00002	单位动作	dan1wei4dong4zuo4
 WIKI_00003	遭遇	zao1yu4
-WIKI_00004	帮助4	bang1zhu44
-WIKI_00005	帮助5	bang1zhu45
-WIKI_00006	帮助6	bang1zhu46
-WIKI_00007	帮助7	bang1zhu47
-WIKI_00008	帮助8	bang1zhu48
-WIKI_00009	帮助9	bang1zhu49
-WIKI_00010	帮助10	bang1zhu410
+WIKI_00004	移动动作	yi2dong4dong4zuo4
+WIKI_00005	冲锋	chong1feng1
+WIKI_00006	回气	hui2qi4
+WIKI_00007	全防御	quan2fang2yu4
+WIKI_00008	倒地	dao3di4
+WIKI_00009	浴血	yu4xue4
+WIKI_00010	属性值	shu3xing4zhi2
+WIKI_00011	防御值	fang2yu4zhi2
+WIKI_00012	行动点	xing2dong4dian3
+WIKI_00013	威能	wei1neng2
+WIKI_00014	借机攻击	jie4ji1gong1ji1
 WIKI_DESC_00001	每个角色的行动顺序，每场遭遇开始时，进行<color=#4ECDC4>先攻检定</color>(<color=#4ECDC4>D20+敏捷调整值</color>)，根据结果决定先后行动顺序
 WIKI_DESC_00002	每个单位回合开始时，会有<color=#D32F2F>标准动作</color>，<color=#1976D2>移动动作</color>，<color=#388E3C>次要动作</color>3个动作，不同的行为会消耗相应的动作，不消耗动作的行为被称为<color=#7B1FA2>自由动作</color>。<br>动作根据优先度可以进行替换<color=#D32F2F>标准动作</color>=><color=#1976D2>移动动作</color>=><color=#388E3C>次要动作</color>
 WIKI_DESC_00003	当遇到敌人时，会进入<color=#4ECDC4>遭遇</color>。<br>根据<color=#4ECDC4>先攻</color>决定好行动顺序后，每个角色开始自己的动作被成为<color=#4ECDC4>回合</color>。<br>每个角色都进行过自己的<color=#4ECDC4>回合</color>后进入下一个循环被称为<color=#4ECDC4>轮</color>。<br>整个战斗持续进行，直到<color=#4ECDC4>遭遇</color>结束。
-WIKI_DESC_00004	帮助介绍4
-WIKI_DESC_00005	帮助介绍5
-WIKI_DESC_00006	帮助介绍6
-WIKI_DESC_00007	帮助介绍7
-WIKI_DESC_00008	帮助介绍8
-WIKI_DESC_00009	帮助介绍9
-WIKI_DESC_00010	帮助介绍10
+WIKI_DESC_00004	<color=#4ECDC4>移动</color>：根据单位<color=#4ECDC4>速度</color>进行移动，离开敌人控制区会触发<color=#4ECDC4>借机攻击</color>。<br><color=#4ECDC4>快步</color>：<color=#4ECDC4>速度1</color>，不会触发<color=#4ECDC4>借机攻击</color><br><color=#4ECDC4>奔跑</color>：单位<color=#4ECDC4>速度+2</color>，<color=#4ECDC4>攻击-5</color>，所有敌人拥有<color=#4ECDC4>战斗优势</color>，直到<color=#4ECDC4>下回合开始</color>，离开敌人控制区会触发<color=#4ECDC4>借机攻击</color>。
+WIKI_DESC_00005	距离目标2格以上(含2格)，消耗<color=#4ECDC4>所有动作</color>冲锋到目标身边，进行一次<color=#4ECDC4>近战攻击+1</color>，离开敌人控制区会触发<color=#4ECDC4>借机攻击</color>。
+WIKI_DESC_00006	<color=#D32F2F>标准动作</color>，消耗一次<color=#4ECDC4>每日回气</color>，回复血量(<color=#4ECDC4>最大血量</color>的4分之1)，<color=#4ECDC4>全防御+2</color>，直到下次<color=#4ECDC4>回合开始</color>，每场<color=#4ECDC4>遭遇</color>一次。
+WIKI_DESC_00007	<color=#D32F2F>标准动作</color>，<color=#4ECDC4>全防御+2</color>，直到下次<color=#4ECDC4>回合开始</color>。
+WIKI_DESC_00008	所有敌人的<color=#4ECDC4>近战攻击</color>有<color=#4ECDC4>战斗优势</color>，对非临近的<color=#4ECDC4>远程攻击</color><color=#4ECDC4>防御+2</color>，<color=#4ECDC4>攻击-2</color>。<br>只能以一半的<color=#4ECDC4>速度</color>进行<color=#4ECDC4>爬行</color>，离开敌人控制区会触发<color=#4ECDC4>借机攻击</color>。<br>消耗<color=#388E3C>次要动作</color>主动卧倒。消耗<color=#1976D2>移动动作</color>可以站起来。
+WIKI_DESC_00009	<color=#4ECDC4>血量</color>下降到一半时的状态。
+WIKI_DESC_00010	<color=#4ECDC4>力量，体质，敏捷，智力，感知，魅力</color>，人物的基本属性。<br><color=#4ECDC4>调整值</color>：(相应属性-10)的一半
+WIKI_DESC_00011	<color=#4ECDC4>护甲</color>：装备防具时的效果，装备轻甲时，获得智力或敏捷的效果。<br><color=#4ECDC4>强韧</color>：力量或体质的效果。<br><color=#4ECDC4>反射</color>：智力或敏捷的效果。<br><color=#4ECDC4>意志</color>：感知或魅力的效果。
+WIKI_DESC_00012	<color=#F9A825>行动点</color>可以替换成任意动作，每场<color=#4ECDC4>遭遇</color>一次，休息一天后可恢复。
+WIKI_DESC_00013	<color=#5B8F62>任意威能</color>：没有使用限制。<br><color=#801C32>遭遇威能</color>：每场遭遇1次。<br><color=#404342>每日威能</color>：每天使用1次，休息一天后可恢复。
+WIKI_DESC_00014	进行一次<color=#4ECDC4>近战攻击</color>，每回合一次。<br>有单位<color=#4ECDC4>离开控制区</color>时，单位近身使用<color=#4ECDC4>远程</color>攻击时。
 ROLE_NAME_0001	汤姆
 ROLE_NAME_0002	丹恩
 ROLE_NAME_0003	巴鲁
