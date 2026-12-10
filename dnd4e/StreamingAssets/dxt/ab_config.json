@@ -14,7 +14,7 @@
                 "Atlas/Common/UiCommon.spriteatlasv2"
             ],
             "dependencies": [],
-            "hash": "5d941d7557f2da71e0e92c89f0a26b28"
+            "hash": "91176a05191262c973d6240e2520a616"
         },
         {
             "name": "atlas/common/uihead.spriteatlasv2",
@@ -44,7 +44,7 @@
                 "Config/Monster/005.asset"
             ],
             "dependencies": [],
-            "hash": "65955a247b037135c0aa7c2b6d73d828"
+            "hash": "3a8bf28263a583a28d87328f33b39f18"
         },
         {
             "name": "fontasset",
@@ -53,7 +53,7 @@
                 "FontAsset/AlimamaFangYuanTiVF-Thin SDF_Outline.mat"
             ],
             "dependencies": [],
-            "hash": "1dafafb625bdd4df949e14d5fa4f81a3"
+            "hash": "6c3202e15213b6a2426c05d635e665ac"
         },
         {
             "name": "prefab/scene/spritetemplate.prefab",
@@ -274,7 +274,7 @@
                 "prefab/ui/item/movebuttonitem.prefab",
                 "prefab/ui/item/powerbuttonitem.prefab"
             ],
-            "hash": "2462ffda06d557112487a25ce1817d65"
+            "hash": "856f30a540fc1202b985af7d966d279b"
         },
         {
             "name": "prefab/ui/panel/notepanel.prefab",
@@ -360,11 +360,11 @@
     "I18Infos": [
         {
             "language": 40,
-            "hash": "160c29e97030f2da0e7b167163715304"
+            "hash": "47a12d5c9b511c0d26f30189906cd60a"
         },
         {
             "language": 10,
-            "hash": "36d857dbd56be86b040bc1cf69388d9a"
+            "hash": "1358c5766c5db55e85dd2f82baf162c1"
         }
     ],
     "AudioInfos": [

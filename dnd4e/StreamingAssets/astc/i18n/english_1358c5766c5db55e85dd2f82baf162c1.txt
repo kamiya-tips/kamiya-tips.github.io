@@ -69,6 +69,7 @@ TEXT_0064	Left hand
 TEXT_0065	Armor
 TEXT_0066	Info
 TEXT_0067	Talent
+TEXT_0079	Combat Advantage
 ABILITY_0	Strength
 ABILITY_1	Constitution
 ABILITY_2	Dexterity
@@ -151,6 +152,8 @@ POWER_00030	Nimble Strike
 POWER_00031	Hunter’s Bear Trap
 POWER_00032	Two-Fanged Strike
 POWER_00033	Twin Strike
+POWER_00034	Energy Orb
+POWER_00035	Incite Faith
 ITEM_00001	Longsword
 ITEM_00002	Quarterstaff
 ITEM_00003	Scale Armor
