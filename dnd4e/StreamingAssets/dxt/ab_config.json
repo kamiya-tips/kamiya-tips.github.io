@@ -14,7 +14,7 @@
                 "Atlas/Common/UiCommon.spriteatlasv2"
             ],
             "dependencies": [],
-            "hash": "c024411bc4d0b923c2e7ff3a6dbf382e"
+            "hash": "9d92e4dd6e0a003eea25c3c1f0eb85ea"
         },
         {
             "name": "atlas/common/uihead.spriteatlasv2",
@@ -53,7 +53,7 @@
                 "FontAsset/AlimamaFangYuanTiVF-Thin SDF_Outline.mat"
             ],
             "dependencies": [],
-            "hash": "c0fc0f1cd05d724d0a0034a82de9397e"
+            "hash": "215f16c0f54d5b8ebaae9d0a40c4d2f8"
         },
         {
             "name": "prefab/scene/spritetemplate.prefab",
@@ -155,7 +155,7 @@
                 "prefab/ui/item/buttonitem.prefab",
                 "prefab/ui/item/powerbuttonitem.prefab"
             ],
-            "hash": "d92bed80cb69e8f2ecebdc4ecd43d818"
+            "hash": "62a361029b08aa28e7151f00305e9d63"
         },
         {
             "name": "prefab/ui/item/powerbuttonitem.prefab",
@@ -166,7 +166,7 @@
                 "atlas/common/uicommon.spriteatlasv2",
                 "fontasset"
             ],
-            "hash": "f3eeac45e39798fc3ba6c7bcd7637fd6"
+            "hash": "544965a277260774b31dff90962ba958"
         },
         {
             "name": "prefab/ui/item/roleinfopowerbuttonitem.prefab",
@@ -177,7 +177,7 @@
                 "atlas/common/uicommon.spriteatlasv2",
                 "fontasset"
             ],
-            "hash": "f16b1c5ded5ddb52028a7d5fb54fe62c"
+            "hash": "af1059f65871cf8b7bd4b79548d67dd1"
         },
         {
             "name": "prefab/ui/item/talentbuttonitem.prefab",
@@ -248,7 +248,7 @@
                 "prefab/ui/item/logtextitem.prefab",
                 "prefab/ui/item/powerbuttonitem.prefab"
             ],
-            "hash": "90f0c4b574649d2de8da8160ab7eb5cd"
+            "hash": "23631afc36a6e985e6672ae06a2e3d68"
         },
         {
             "name": "prefab/ui/panel/notepanel.prefab",
@@ -273,7 +273,7 @@
                 "prefab/ui/item/roleinfopowerbuttonitem.prefab",
                 "prefab/ui/item/talentbuttonitem.prefab"
             ],
-            "hash": "409840e1ffee7234706ea24b2839483d"
+            "hash": "682e0384bc72032d5b2c86a57251c2d5"
         },
         {
             "name": "prefab/ui/panel/settingpanel.prefab",
