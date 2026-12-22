@@ -14,7 +14,7 @@
                 "Atlas/Common/UiCommon.spriteatlasv2"
             ],
             "dependencies": [],
-            "hash": "38bdcf1880e8931e337dc54365a3ed39"
+            "hash": "c024411bc4d0b923c2e7ff3a6dbf382e"
         },
         {
             "name": "atlas/common/uihead.spriteatlasv2",
@@ -22,7 +22,7 @@
                 "Atlas/Common/UiHead.spriteatlasv2"
             ],
             "dependencies": [],
-            "hash": "21c8892a802550c1e97804059fc1a6cc"
+            "hash": "f07cdcb22edcf35ecd0a37a437ba3456"
         },
         {
             "name": "config",
@@ -44,7 +44,7 @@
                 "Config/Monster/005.asset"
             ],
             "dependencies": [],
-            "hash": "3a8bf28263a583a28d87328f33b39f18"
+            "hash": "7a3643287129a134b216c38c01cf3bf3"
         },
         {
             "name": "fontasset",
@@ -53,7 +53,7 @@
                 "FontAsset/AlimamaFangYuanTiVF-Thin SDF_Outline.mat"
             ],
             "dependencies": [],
-            "hash": "d71687db4bebd7e3dfe515b7cdf10b9c"
+            "hash": "c0fc0f1cd05d724d0a0034a82de9397e"
         },
         {
             "name": "prefab/scene/spritetemplate.prefab",
@@ -100,7 +100,7 @@
                 "atlas/common/uicommon.spriteatlasv2",
                 "fontasset"
             ],
-            "hash": "b044b8cd4e901d5754373877c79da194"
+            "hash": "684caa14cf366ccb2665ccdb109ebbc7"
         },
         {
             "name": "prefab/ui/item/defenseitem.prefab",
@@ -145,28 +145,6 @@
             "hash": "ce0df7369691675867afa207b3bbb27e"
         },
         {
-            "name": "prefab/ui/item/minorbuttonitem.prefab",
-            "assets": [
-                "Prefab/UI/Item/MinorButtonItem.prefab"
-            ],
-            "dependencies": [
-                "atlas/common/uicommon.spriteatlasv2",
-                "fontasset"
-            ],
-            "hash": "4d9489b9457ac28496fb643dc426abd9"
-        },
-        {
-            "name": "prefab/ui/item/movebuttonitem.prefab",
-            "assets": [
-                "Prefab/UI/Item/MoveButtonItem.prefab"
-            ],
-            "dependencies": [
-                "atlas/common/uicommon.spriteatlasv2",
-                "fontasset"
-            ],
-            "hash": "6873cf851afb0362e0ea7984ebca8a98"
-        },
-        {
             "name": "prefab/ui/item/opgroupitem.prefab",
             "assets": [
                 "Prefab/UI/Item/OpGroupItem.prefab"
@@ -175,11 +153,9 @@
                 "atlas/common/uicommon.spriteatlasv2",
                 "fontasset",
                 "prefab/ui/item/buttonitem.prefab",
-                "prefab/ui/item/minorbuttonitem.prefab",
-                "prefab/ui/item/movebuttonitem.prefab",
                 "prefab/ui/item/powerbuttonitem.prefab"
             ],
-            "hash": "0b87adf7d54cf0421cd815cb6d7f0b6b"
+            "hash": "d92bed80cb69e8f2ecebdc4ecd43d818"
         },
         {
             "name": "prefab/ui/item/powerbuttonitem.prefab",
@@ -190,7 +166,7 @@
                 "atlas/common/uicommon.spriteatlasv2",
                 "fontasset"
             ],
-            "hash": "7bf96f5ed7f84aa673d15d51bfd6bcf7"
+            "hash": "f3eeac45e39798fc3ba6c7bcd7637fd6"
         },
         {
             "name": "prefab/ui/item/roleinfopowerbuttonitem.prefab",
@@ -270,11 +246,9 @@
                 "prefab/ui/item/buttonitem.prefab",
                 "prefab/ui/item/headitem.prefab",
                 "prefab/ui/item/logtextitem.prefab",
-                "prefab/ui/item/minorbuttonitem.prefab",
-                "prefab/ui/item/movebuttonitem.prefab",
                 "prefab/ui/item/powerbuttonitem.prefab"
             ],
-            "hash": "ef82778b53fc6a7d7590451780a7f064"
+            "hash": "90f0c4b574649d2de8da8160ab7eb5cd"
         },
         {
             "name": "prefab/ui/panel/notepanel.prefab",
@@ -299,7 +273,7 @@
                 "prefab/ui/item/roleinfopowerbuttonitem.prefab",
                 "prefab/ui/item/talentbuttonitem.prefab"
             ],
-            "hash": "272c15df5796c75b42b3f6404f555034"
+            "hash": "409840e1ffee7234706ea24b2839483d"
         },
         {
             "name": "prefab/ui/panel/settingpanel.prefab",
