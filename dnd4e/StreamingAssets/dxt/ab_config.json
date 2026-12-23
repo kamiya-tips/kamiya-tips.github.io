@@ -14,7 +14,7 @@
                 "Atlas/Common/UiCommon.spriteatlasv2"
             ],
             "dependencies": [],
-            "hash": "9d92e4dd6e0a003eea25c3c1f0eb85ea"
+            "hash": "6605bdd58b29828e87686ae6b0ff58e9"
         },
         {
             "name": "atlas/common/uihead.spriteatlasv2",
@@ -30,6 +30,7 @@
                 "Config/Encounter/001.asset",
                 "Config/Encounter/002.asset",
                 "Config/Encounter/003.asset",
+                "Config/Encounter/004.asset",
                 "Config/Map/001.asset",
                 "Config/MapCell/001.asset",
                 "Config/MapCell/002.asset",
@@ -44,7 +45,7 @@
                 "Config/Monster/005.asset"
             ],
             "dependencies": [],
-            "hash": "7a3643287129a134b216c38c01cf3bf3"
+            "hash": "edea4a074af4f19ec9656c45ec488f9d"
         },
         {
             "name": "fontasset",
@@ -53,7 +54,7 @@
                 "FontAsset/AlimamaFangYuanTiVF-Thin SDF_Outline.mat"
             ],
             "dependencies": [],
-            "hash": "215f16c0f54d5b8ebaae9d0a40c4d2f8"
+            "hash": "40127f4eac984b471c53a1a10ffbaadd"
         },
         {
             "name": "prefab/scene/spritetemplate.prefab",
